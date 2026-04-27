@@ -33,4 +33,4 @@ The code repository is organized as `orlm-replication-ps7`. It includes a README
 python3 code/run_all.py
 ```
 
-The repository currently exists locally. After pushing it to GitHub, insert the public or instructor-accessible GitHub URL here.
+GitHub repository link: https://github.com/zeweiyucuhk/DOTE-6635-Yu_Zewei-Xie_Lizhuo_PS7
