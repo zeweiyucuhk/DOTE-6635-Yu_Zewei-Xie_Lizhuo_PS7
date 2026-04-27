@@ -1,0 +1,7 @@
+benchmark,n,correct,paper_reported,reproduced_from_released_executions,difference_pct_points
+NL4OPT,245,210,0.857,0.857,0.01
+MAMO EasyLP,652,537,0.823,0.824,0.06
+MAMO ComplexLP,211,79,0.374,0.374,0.04
+IndustryOR,100,38,0.380,0.380,0.00
+Micro Avg,1208,864,0.714,0.715,0.12
+Macro Avg,,,0.608,0.609,0.08

@@ -1,0 +1,73 @@
+benchmark,index,ground_truth,prediction,execution_state,question
+NL4OPT,7,236.5,224.0,Execution Successful and Best Solution Found,"A chair produced by Elm Furniture yields a profit of $43, while every dresser yields a $52 profit. Each week, 17 gallons of stain and 11 lengths of oak wood are available. Each chair requires 1.4 gallons of stain and 2 lengths of oak wood, "
+NL4OPT,20,7.0,6.276595744680851,Execution Successful and Best Solution Found,My grandma is required to take two medicines Z1 and D3 everyday. She needs to take at least 5 grams of Z1 and 10 grams of D3 everyday. These medicines are available in two pills named Zodiac and Sunny. One pill of Zodiac contains 1.3 grams 
+NL4OPT,29,-99999.0,3000.0,Execution Successful and Best Solution Found,"A fishery wants to transport their catch. They can either use local sled dogs or trucks. Local sled dogs and trucks can take different amount of fish per trip. Also, the cost per trip for sled dogs and truck is also differs. You should note"
+NL4OPT,33,No Best Solution,233.5,Execution Successful and Best Solution Found,Both sulfate and ginger need to be added to a shampoo. One unit of sulfate takes 0.5 minutes to be effective while one unit of ginger takes 0.75 minutes to be effective. The shampoo must contain at least 100 units of sulfates and a total of
+NL4OPT,37,No Best Solution,1215.0,Execution Successful and Best Solution Found,A recycling company collects recycling from neighborhoods using small and large bins. A small bin requires 2 workers while a large bin requires 5 workers. A small bin can hold 25 units of recycling material and a large bin can hold 60 units
+NL4OPT,44,300.0,210.0,Execution Successful and Best Solution Found,Both coconut oil and lavender need to be added to a body wash. One unit of coconut oil takes 0.7 minutes to be effective while one unit of lavender takes 0.9 minutes to be effective. The body wash must contain at least 300 units of coconut 
+NL4OPT,49,-99999.0,No Best Solution,Execution Successful but No Best Solution Found,"A taxi company will purchase vehicles to rent to their drivers. They are interested in purchasing either motorcycles or sedans. A motorcycle can transport 30 people, produces 4 units of pollution, and earns the taxi company $100 per shift. "
+NL4OPT,54,3.0,2.5,Execution Successful and Best Solution Found,A young boy is trying to grow taller by drinking milk and eating vegetables. He wants to get a minimum of 100 units of calcium and 50 units of iron per day. A glass of milk costs $1 and contains 40 units of calcium and 25 units of iron. A p
+NL4OPT,73,-99999.0,76.0,Execution Successful and Best Solution Found,"A university research lab can make two types of diabetes medicine, medicine A and medicine B. Per dose, medicine A takes 30 units of imported material and 50 units of mRNA to make. Per dose, medicine B takes 40 units of imported material an"
+NL4OPT,80,6.4,20.8,Execution Successful and Best Solution Found,"A patient in the hospital can take two different pain killers, pain killer 1 and pain killer 2. Per dose, pain killer 1 delivers 0.5 units of medicine to the legs and 0.8 units of medicine to the back. Per dose, pain killer 2 delivers 0.7 u"
+MAMO EasyLP,1,168,No Best Solution,Execution Successful but No Best Solution Found,"A marketing manager is planning a campaign with two main strategies: advertising and promotion. The manager has determined that the effectiveness of the campaign, measured in impact points, must be at least 100 and can be calculated as twic"
+MAMO EasyLP,14,16,18.0,Execution Successful and Best Solution Found,"An energy company is planning to invest in solar and wind energy projects. The cost of investing in the solar project per unit is $\$4$, while it's $\$5$ for the wind project. In order to achieve a balanced portfolio, the total power output"
+MAMO EasyLP,16,3000,4000.0,Execution Successful and Best Solution Found,"A marketing manager is planning a new campaign and has two channels to choose from, $X$ and $Y$. Both channels have different costs per unit of effectiveness: $\$5$ for channel $X$ and $\$3$ for channel $Y$. The total effectiveness score, c"
+MAMO EasyLP,35,340,740.0,Execution Successful and Best Solution Found,"A finance manager is planning the allocation of a total investment fund of $\$10,000$ between two potential investment opportunities: X and Y. The minimum amount that can be invested in opportunity $X$ is $\$2,000$, and for opportunity $Y$,"
+MAMO EasyLP,36,67000,No Best Solution,Execution Successful but No Best Solution Found,"A financial advisor is trying to allocate investment funds between two investment options: $X$ and $Y$. The investments in both options combined cannot exceed $\$200,000$, due to the client's budget constraints. To ensure a diversified port"
+MAMO EasyLP,37,2500,300.0,Execution Successful and Best Solution Found,"A finance manager is planning to allocate funds between two investment options, X and Y. The investment in option $X$ cannot be less than \$10,000 and for option $Y$, it cannot be less than \$5,000. The combined investment in both options s"
+MAMO EasyLP,39,70000,70000000.0,Execution Successful and Best Solution Found,"In a financial planning scenario, an investment manager needs to allocate funds between two investment options: X and Y. The allocations must be whole numbers due to the nature of the investments. The total amount invested in both options c"
+MAMO EasyLP,41,102000,85000.0,Execution Successful and Best Solution Found,A financial advisor is assisting a client in allocating investment funds between two types of assets: stocks and bonds. The total amount invested in stocks and bonds needs to satisfy the following constraints: \n\n- The combined amount inve
+MAMO EasyLP,45,40,20.0,Execution Successful and Best Solution Found,"In a healthcare scenario, a hospital needs to allocate resources between two critical departments: $X$ represents the emergency department and $Y$ represents the surgery department. The resource allocation for both departments combined is c"
+MAMO EasyLP,51,100,120.0,Execution Successful and Best Solution Found,"A hospital is planning to allocate staff resources between doctors and nurses for an upcoming health campaign. The total number of staff members (doctors and nurses combined) needed for the campaign must be at least 20. Furthermore, due to "
+MAMO ComplexLP,3,26.0,22.0,Execution Successful and Best Solution Found,"Imagine you're a college student aiming to balance your diet and budget. You have identified nine different food items from your local grocery store that you can include in your menu: Chicken, Rice, Apples, Steak, Lentils, Fish, Tofu, Chees"
+MAMO ComplexLP,6,22.0,19.705179282868528,Execution Successful and Best Solution Found,"Imagine you are tasked with planning a nutritious and cost-effective meal plan for the day, ensuring that you meet specific nutritional targets. You have a selection of six different food items, each with unique nutritional values and costs"
+MAMO ComplexLP,21,10.0,9.450000000000001,Execution Successful and Best Solution Found,"Imagine you're trying to balance your nutritional intake and budget for the week. You have an array of eight different food items to choose from: Chicken, Rice, Eggs, Beans, Spinach, Corn, Beef, and Broccoli. These foods each offer differen"
+MAMO ComplexLP,36,14.0,13.119565217391305,Execution Successful and Best Solution Found,"You're on a mission to carefully plan your weekly meal prep, aiming to meet your specific dietary needs while keeping your budget in check. After doing some research, you've found seven different food items that you're considering incorpora"
+MAMO ComplexLP,39,6218.0,No Best Solution,Execution Successful but No Best Solution Found,Imagine you are tasked with managing the distribution of medical supplies among seven regional hospitals to ensure each has enough supplies to handle an impending health crisis. Each hospital starts with a certain stock of supplies but requ
+MAMO ComplexLP,40,6783.0,,"Execution Failed: 2024-05-19 10:27:15 [INFO] checks license for COPT v7.1.2 20240411
+2024-05-19 10:27:15 [WARN] no license files in current working folder: /mntcephfs/lab_data/tangzhengyang/ORLM
+2024-05-19 10:27:15 [WARN] no license files in binary folder: /mntcephfs/lab_data/tangzhengyang/conda/ReProver/bin
+2024-05-19 10:27:15 [WARN] no license files in HOME folder: /home/tangzhengyang/copt
+2024-05-19 10:27:15 [INFO] empty environment variable: COPT_LICENSE_DIR
+2024-05-19 10:27:15 [WARN] no license files in EV 'COPT_LICENSE_DIR': 
+
+No license found. Starting COPT with size limitations for non-commercial use
+Please apply for a license from www.shanshu.ai/copt
+
+Cardinal Optimizer v7.1.2. Build date Apr 11 2024
+Copyright Cardinal Operations 2024. All Rights Reserved
+
+","Imagine you are the head of a massive logistics company responsible for distributing medical supplies among seven regions during a global health crisis. Each region currently has a certain amount of supplies, but they each need different qu"
+MAMO ComplexLP,41,4813.0,,"Execution Failed: 2024-05-19 10:27:15 [INFO] checks license for COPT v7.1.2 20240411
+2024-05-19 10:27:15 [WARN] no license files in current working folder: /mntcephfs/lab_data/tangzhengyang/ORLM
+2024-05-19 10:27:15 [WARN] no license files in binary folder: /mntcephfs/lab_data/tangzhengyang/conda/ReProver/bin
+2024-05-19 10:27:15 [WARN] no license files in HOME folder: /home/tangzhengyang/copt
+2024-05-19 10:27:15 [INFO] empty environment variable: COPT_LICENSE_DIR
+2024-05-19 10:27:15 [WARN] no license files in EV 'COPT_LICENSE_DIR': 
+
+No license found. Starting COPT with size limitations for non-commercial use
+Please apply for a license from www.shanshu.ai/copt
+
+Cardinal Optimizer v7.1.2. Build date Apr 11 2024
+Copyright Cardinal Operations 2024. All Rights Reserved
+
+","Imagine you're coordinating the distribution of medical supplies to four different clinics to prepare for an upcoming health drive. Each clinic starts with a certain stock of supplies, but each has a specific requirement to ensure they are "
+MAMO ComplexLP,42,8090.0,No Best Solution,Execution Successful but No Best Solution Found,"Imagine you are the director of a non-profit organization tasked with providing food supplies to six regions suffering from a famine. Each region has a certain amount of food already, but they require more to sustain their population throug"
+MAMO ComplexLP,43,2114.0,No Best Solution,Execution Successful but No Best Solution Found,"Welcome to the world of international logistics! You are a resource manager at a global company, responsible for the allocation of a valuable product among your six international warehouses.
+
+Here's what each warehouse currently has and wha"
+MAMO ComplexLP,44,5213.0,No Best Solution,Execution Successful but No Best Solution Found,You are managing the supplies of seven warehouses located in different regions. Each warehouse starts with a certain amount of supplies but needs a specific amount to fulfill the demands. Your task is to devise a plan to move supplies from 
+IndustryOR,15,-99999,8.7,Execution Successful and Best Solution Found,"A strategic bomber squadron has been ordered to destroy enemy military targets. It is known that there are four key areas, and destroying any one of them will achieve the objective. To complete this mission, the limits are set at $48000 \ma"
+IndustryOR,27,16.0,No Best Solution,Execution Successful but No Best Solution Found,"Mary is planning her dinner for tonight. Each 100 grams of okra contains 3.2 grams of fiber, each 100 grams of carrots contains 2.7 grams of fiber, each 100 grams of celery contains 1.6 grams of fiber, and each 100 grams of cabbage contains"
+IndustryOR,28,16.0,No Best Solution,Execution Successful but No Best Solution Found,"A new company is opening in a small town and needs to decide how to deliver its products to customers in surrounding cities. The company can choose from three modes of transportation: cars, trucks, and buses. Each car trip generates 100 uni"
+IndustryOR,29,4685100,No Best Solution,Execution Successful but No Best Solution Found,"An Italian transportation company needs to transport some empty containers from its 6 warehouses (located in Verona, Perugia, Rome, Pescara, Taranto, and La Spezia) to major national ports (Genoa, Venice, Ancona, Naples, Bari). The inventor"
+IndustryOR,30,5004,No Best Solution,Execution Successful but No Best Solution Found,"A project consists of the following 7 activities, with their durations (in days) as follows: $A(4), B(3), C(5), D(2), E(10), F(10), G(1)$. The following priorities are also given: $A \\rightarrow G, D ; E, G \\rightarrow F; D, F \\rightarro"
+IndustryOR,31,42.1,No Best Solution,Execution Successful but No Best Solution Found,"On Danzig Street, vehicles can park on both sides of the street. Mr. Edmunds, who lives at number 1, is organizing a party with about 30 attendees who will arrive in 15 cars. The length of the i-th car, denoted as $\lambda_i$, is given in m"
+IndustryOR,32,8800,No Best Solution,Execution Successful but No Best Solution Found,"A certain store has formulated a purchasing and selling plan for a certain product from July to December. It is known that the store's warehouse capacity cannot exceed 500 units. By the end of June, there are already 200 units in stock. Fro"
+IndustryOR,33,1360,No Best Solution,Execution Successful but No Best Solution Found,"A trading company specializes in wholesale business of a certain kind of miscellaneous grain. The company has a warehouse with a capacity of 5000 units. On January 1st, the company has a stock of 1000 units of miscellaneous grain and a capi"
+IndustryOR,34,770.0,No Best Solution,Execution Successful but No Best Solution Found,"There are 8 villages in Tuanjie Township, with their respective coordinates and the number of elementary school students shown in Table 5-14.
+
+Table 5-14
+\begin{tabular}{c|c|c|c}
+\hline Village Code & \multicolumn{2}{|c|}{Coordinate Positio"
+IndustryOR,35,14,No Best Solution,Execution Successful but No Best Solution Found,"Now we need to determine 4 out of 5 workers to each complete one of the four tasks. Since each worker has different skill sets, the amount of time required for each worker to complete each task is also different. The time required for each "

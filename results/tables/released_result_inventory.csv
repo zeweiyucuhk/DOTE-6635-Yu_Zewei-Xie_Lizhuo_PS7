@@ -1,0 +1,5 @@
+benchmark,path,rows,fields
+NL4OPT,data/raw/released_results/NL4OPT.executed.jsonl,245,"source, en_question, en_answer, prompt, q2mc_en_prompt, en_math_model_coptpy_code, to_run_script, execution_result, execution_best_solution, execution_state"
+MAMO EasyLP,data/raw/released_results/MAMO_EasyLP.executed.jsonl,652,"en_question, en_answer, prompt, q2mc_en_prompt, en_math_model_coptpy_code, to_run_script, execution_result, execution_best_solution, execution_state"
+MAMO ComplexLP,data/raw/released_results/MAMO_ComplexLP.executed.jsonl,211,"en_question, en_answer, prompt, q2mc_en_prompt, en_math_model_coptpy_code, to_run_script, execution_result, execution_best_solution, execution_state"
+IndustryOR,data/raw/released_results/IndustryOR.executed.jsonl,100,"en_answer, difficulty, scene, type, en_question, prompt, q2mc_en_prompt, en_math_model_coptpy_code, to_run_script, execution_result, execution_best_solution, execution_state"

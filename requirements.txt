@@ -1,0 +1,4 @@
+# The partial replication scripts use only the Python standard library.
+# Full ORLM training/inference requires the official dependencies in
+# original/code/ORLM/requirements.txt, including torch, transformers, vllm,
+# datasets, deepspeed, accelerate, and coptpy.
